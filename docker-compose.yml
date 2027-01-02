@@ -21,7 +21,7 @@ services:
     build:
       context: ./frontend
       args:
-        VITE_API_URL: http://localhost:8010
+        VITE_API_URL: ""
       secrets:
         - frontend_env
     container_name: slipstack-frontend
